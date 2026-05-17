@@ -2469,12 +2469,6 @@
 		(uuid "28588125-3d42-447c-9d7e-b823fad9e17f")
 	)
 	(junction
-		(at 193.04 114.3)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "33d92586-c13e-4b02-af02-c9fe5dc9a113")
-	)
-	(junction
 		(at 165.1 170.18)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2497,6 +2491,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "461fcc51-9cb0-4dc8-acc8-b169d045e3fe")
+	)
+	(junction
+		(at 172.72 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "582fdc14-7442-48b6-9b2a-9a25058081ab")
 	)
 	(junction
 		(at 127 162.56)
@@ -2630,9 +2630,15 @@
 		(color 0 0 0 0)
 		(uuid "f7278b9f-ed02-4346-bcdf-f807f445eef0")
 	)
+	(junction
+		(at 172.72 170.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f9bccad9-e717-40f8-bd95-3d38a3c1e714")
+	)
 	(wire
 		(pts
-			(xy 193.04 114.3) (xy 194.31 114.3)
+			(xy 186.69 114.3) (xy 194.31 114.3)
 		)
 		(stroke
 			(width 0)
@@ -2699,6 +2705,16 @@
 			(type default)
 		)
 		(uuid "1e5e812f-7a10-4660-a0ab-229dc3a12765")
+	)
+	(wire
+		(pts
+			(xy 172.72 162.56) (xy 180.34 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ed4bc5b-df1f-491b-b514-2302ea445786")
 	)
 	(wire
 		(pts
@@ -2952,6 +2968,16 @@
 	)
 	(wire
 		(pts
+			(xy 172.72 170.18) (xy 180.34 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d1d0b4a-32b5-453d-8655-b61421a0034d")
+	)
+	(wire
+		(pts
 			(xy 168.91 114.3) (xy 175.26 114.3)
 		)
 		(stroke
@@ -3112,16 +3138,6 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 114.3) (xy 193.04 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f105ab8f-cebb-46e8-bd57-9beb7bd26a02")
-	)
-	(wire
-		(pts
 			(xy 96.52 162.56) (xy 104.14 162.56)
 		)
 		(stroke
@@ -3129,16 +3145,6 @@
 			(type default)
 		)
 		(uuid "f432f1ca-da31-488f-aa40-d877437eeb57")
-	)
-	(wire
-		(pts
-			(xy 193.04 107.95) (xy 193.04 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f4c36af9-be7f-4861-9fa6-1f2c0a166801")
 	)
 	(wire
 		(pts
@@ -3429,29 +3435,6 @@
 				)
 				(justify left)
 				(hide yes)
-			)
-		)
-	)
-	(netclass_flag ""
-		(length 2.54)
-		(shape diamond)
-		(at 193.04 107.95 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "04b73ee2-43a9-46aa-b12d-4faa659d730c")
-		(property "Netclass" "PWR_FLAG"
-			(at 194.2465 105.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -5265,7 +5248,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm_H5mm"
+		(property "Footprint" "Button_Switch_SMD:SW_Push_SPST_NO_Alps_SKRK"
 			(at 160.02 59.69 0)
 			(effects
 				(font
@@ -5614,7 +5597,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm_H5mm"
+		(property "Footprint" "Button_Switch_SMD:SW_Push_SPST_NO_Alps_SKRK"
 			(at 160.02 45.72 0)
 			(effects
 				(font
@@ -6803,6 +6786,75 @@
 			(project "Lab5_project"
 				(path "/3892be8a-6e82-4489-a0d0-93b919e5b75e/c9c5e361-af25-400f-a980-a1d42170d0cd"
 					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 180.34 166.37 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "fb896a32-78d3-429f-92f5-3e2af37d9397")
+		(property "Reference" "C18"
+			(at 177.8 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1 uF"
+			(at 177.8 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 181.3052 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 180.34 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 180.34 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "2cd111d3-fbd6-43cc-8ea9-4b8f41257b38")
+		)
+		(pin "1"
+			(uuid "37aff907-e2b2-4779-b30e-ea2b75b70486")
+		)
+		(instances
+			(project "Lab5_project"
+				(path "/3892be8a-6e82-4489-a0d0-93b919e5b75e/c9c5e361-af25-400f-a980-a1d42170d0cd"
+					(reference "C18")
 					(unit 1)
 				)
 			)
